@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:layout_height="wrap_content">
+
+<!--    image goes here-->
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="200dp"
+        android:src="@drawable/ic_launcher_background"
+        android:id="@+id/product_photo"
+        android:scaleType="centerCrop"/>
+
+<!--product name goes here-->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Product Name"
+            android:id="@+id/product_name"/>
+
+<!--    product description goes here-->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Product Description"
+        android:id="@+id/product_description"/>
+
+
+<!--    product cost-->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Product cost"
+            android:id="@+id/product_cost"/>
+
+<!--    purchase button-->
+            <Button
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Purchase Now"
+                android:id="@+id/purchase"
+                android:backgroundTint="#9E9A9A"/>
+
+
+</LinearLayout>
